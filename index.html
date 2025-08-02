@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ramadhani Maulana Raharjo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="img/logo1.png" alt="Website Logo" class="logo-image">
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#headquarters" class="nav-link">Our Profile</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#message" class="nav-link">Message Us</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="welcome-section">
+            <div class="container">
+                <div class="welcome-content">
+                    <div class="welcome-text">
+                        <h1 id="welcome-message">Hello I'am Ramadhani Maulana Raharjo</h1>
+                        <p>Saya berasal dari Malang, Jawa Timur. Ini adalah website pertama saya. Website ini tugas mini coding project dari Revou - Software Engineering.</p>
+                    </div>
+                    <div class="welcome-image">
+                        <img src="img/malang.jpeg" alt="Ramadhani Maulana Raharjo" class="profile-image">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="headquarters" class="headquarters-section">
+            <div class="container">
+                <h2>Our Headquarter</h2>
+                <div class="headquarters-grid">
+                    <div class="headquarters-item">
+                        <img src="img/mlg.jpg" alt="Headquarter Malang" class="headquarter-image">
+                        <h3>Malang</h3>
+                    </div>
+                    <div class="headquarters-item">
+                        <img src="img/mlg.jpg" alt="Headquarter Malang" class="headquarter-image">
+                        <h3>Malang</h3>
+                    </div>
+                    <div class="headquarters-item">
+                        <img src="img/mlg.jpg" alt="Headquarter Malang" class="headquarter-image">
+                        <h3>Malang</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <h2>Projects Portfolio</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <img src="img/Website Relawan.png" alt="Project 1">
+                        <h3>Website Volunvibes - Volunteer</h3>
+                    </div>
+                    <div class="portfolio-item">
+                        <img src="img/port.png" alt="Project 2">
+                        <h3>Web Portofolio</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="message" class="message-section">
+            <div class="container">
+                <h2>Message Us</h2>
+                <div class="message-content">
+                    <div class="message-form">
+                        <form id="messageForm">
+                            <div class="form-group">
+                                <label for="nama">Nama:</label>
+                                <input type="text" id="nama" name="nama" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="tanggal">Tanggal Lahir:</label>
+                                <input type="date" id="tanggal" name="tanggal" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Jenis Kelamin:</label>
+                                <div class="radio-group">
+                                    <label><input type="radio" name="gender" value="Laki-Laki" required> Laki-Laki</label>
+                                    <label><input type="radio" name="gender" value="Perempuan" required> Perempuan</label>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="pesan">Pesan:</label>
+                                <textarea id="pesan" name="pesan" placeholder="Pesan" required></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn">Submit</button>
+                        </form>
+                    </div>
+                    <div class="message-info">
+                        <div class="info-box">
+                            <p><strong>Current time:</strong> <span id="current-time"></span></p>
+                            <div id="form-output">
+                                <p><strong>Nama:</strong> Ramadhani Maulana Raharjo</p>
+                                <p><strong>Tanggal Lahir:</strong> 01/11/2004</p>
+                                <p><strong>Jenis Kelamin:</strong> Laki - Laki</p>
+                                <p><strong>Pesan:</strong> Hello World</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Created By Ramadhani Maulana Raharjo.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
